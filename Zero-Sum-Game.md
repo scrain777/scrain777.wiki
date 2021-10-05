@@ -8,6 +8,8 @@ I created this space to start talking about our world and how we can make it a b
 
 * I will get in trouble with the social police of various types. 
 
+Head over to https://github.com/scrain777/scrain777/discussions to add your wisdom to the conversation.
+
 # Zero Sum Games
 A "zero sum game" is a game where the resources are fixed, and the winners and losers balance each other. Say I have $10 and I play a game with you, where you end up getting the $10 in the end. That means I don't have it anymore: I lost $10 so that you could win $10.
 
