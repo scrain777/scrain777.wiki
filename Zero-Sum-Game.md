@@ -1,3 +1,5 @@
+(C)Copyright 2021, all rights reserved, Dr. Steven P. Crain.
+
 I created this space to start talking about our world and how we can make it a blessing to everyone who lives in it.
 
 * I will say some dumb things that I will regret later! How can we learn from each other if we aren't willing to make a few mistakes along the way?
