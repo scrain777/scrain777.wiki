@@ -1,5 +1,7 @@
 # Racism
 
+(C)Copyright 2021, all rights reserved, Dr. Steven P. Crain.
+
 ## Ism
 An "ism" is a portal on the world:
 * There is too much happening in the world to see all of it. The "ism" filters what is important enough to attend to it.
