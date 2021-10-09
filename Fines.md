@@ -1,5 +1,7 @@
 # Fines
 
+(C)Copyright, all rights reserved, Dr. Steven P. Crain
+
 Fines are the bread-and-butter of legislation and regulation. If there is any behavior that we want to stop as a society, and we cannot justify using jail, we charge a fine. There are a whole bunch of problems with relying so heavily on fines.
 
 ## Fines Don't Work
